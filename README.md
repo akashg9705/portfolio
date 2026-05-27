@@ -2,6 +2,8 @@
 
 A premium, recruiter-friendly, dark neon cyberpunk portfolio website built as a full-stack application.
 
+LIVE LINK : https://portfolio-inky-iota-50.vercel.app/
+
 ## Core Tech Stack
 * **Frontend:** React + Vite + TailwindCSS + Framer Motion
 * **Backend:** Python FastAPI
